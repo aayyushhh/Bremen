@@ -1,0 +1,79 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.login-card {
+  background: white;
+  padding: 28px 30px;
+  max-width: 380px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 22px;
+  color: #0b3c5d;
+}
+
+.input-group {
+  position: relative;
+  margin: 18px 0;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  font-size: 16px;
+  padding: 10px 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group label {
+  position: absolute;
+  left: 8px;
+  top: 10px;
+  pointer-events: none;
+  transition: 0.3s;
+  font-size: 15px;
+  color: #777;
+}
+
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label {
+  top: -12px;
+  font-size: 12px;
+  color: #0b3c5d;
+}
+
+.input-group input:focus {
+  border-bottom-color: #0b3c5d;
+}
+
+.btn-submit {
+  width: 100%;
+  background: #0b3c5d;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 17px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-submit:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #cc0000;
+  margin-top: 10px;
+  font-size: 14px;
+}

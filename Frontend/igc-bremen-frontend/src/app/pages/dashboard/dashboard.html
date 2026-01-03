@@ -1,0 +1,48 @@
+<div class="dashboard-container">
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>{{ text.title }}</h1>
+      <p>{{ text.subtitle }}</p>
+
+      <div class="hero-buttons">
+        <a routerLink="/login" class="btn primary-btn">{{ text.login }}</a>
+        <a routerLink="/signup" class="btn secondary-btn">{{ text.signup }}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Cards -->
+  <section class="features-section">
+    <div class="feature-card">
+      <div class="icon">🎓</div>
+      <h3>{{ text.f1 }}</h3>
+      <p>Connect with alumni who’ve been through the same journey.</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">💼</div>
+      <h3>{{ text.f2 }}</h3>
+      <p>Find internships and job guidance tailored for you.</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">🏙️</div>
+      <h3>{{ text.f3 }}</h3>
+      <p>Get help with Anmeldung, banking & local settlement.</p>
+    </div>
+  </section>
+
+  <!-- Quick Tips -->
+  <section class="tips-section">
+    <h2>{{ langService.currentLang === 'en' ? 'Quick Tips' : 'Schnelle Tipps' }}</h2>
+    <ul>
+      <li>{{ langService.currentLang === 'en' ? 'Complete your profile to get better matches.' : 'Vervollständigen Sie Ihr Profil für bessere Vorschläge.' }}</li>
+      <li>{{ langService.currentLang === 'en' ? 'Check internship referrals regularly.' : 'Überprüfen Sie regelmäßig Praktikumsempfehlungen.' }}</li>
+      <li>{{ langService.currentLang === 'en' ? 'Ask alumni about city admin help.' : 'Fragen Sie Alumni nach Hilfe bei der Stadtverwaltung.' }}</li>
+    </ul>
+  </section>
+
+
+</div>

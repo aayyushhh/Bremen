@@ -1,0 +1,132 @@
+/* Container and layout */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Card */
+.form-card {
+  background: #ffffff;
+  max-width: 400px;
+  width: 100%;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+.form-card h2 {
+  margin-bottom: 22px;
+  font-size: 24px;
+  color: #0b3c5d;
+}
+
+/* Input field group */
+.input-group {
+  position: relative;
+  margin: 18px 0;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 10px 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group label {
+  position: absolute;
+  left: 8px;
+  top: 10px;
+  pointer-events: none;
+  transition: 0.3s;
+  font-size: 15px;
+  color: #777;
+}
+
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label {
+  top: -12px;
+  font-size: 12px;
+  color: #0b3c5d;
+}
+
+/* Underline highlight on focus */
+.input-group input:focus {
+  border-bottom-color: #0b3c5d;
+}
+
+/* Submit button */
+.btn-submit {
+  width: 100%;
+  background: #0b3c5d;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 17px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background: #0a324d;
+}
+
+.btn-submit:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Animation for card */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* ————— Styled Select Dropdown ————— */
+.input-group select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0b3c5d;
+  cursor: pointer;
+  outline: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230b3c5d' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px 8px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-group select:focus {
+  border-color: #0b3c5d;
+  box-shadow: 0 0 6px rgba(11, 60, 93, 0.35);
+}
+
+/* Optional: style placeholder color */
+.input-group select option:first-child {
+  color: #777;
+}
+
+/* Keep label positioned correctly */
+.input-group label {
+  position: absolute;
+  left: 10px;
+  top: -10px;
+  background: #ffffff;
+  padding: 0 6px;
+  font-size: 14px;
+  color: #0b3c5d;
+}

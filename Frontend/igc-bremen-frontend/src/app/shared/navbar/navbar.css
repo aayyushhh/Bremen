@@ -1,0 +1,64 @@
+/* Navbar container */
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0b3c5d;
+  padding: 12px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+/* Navigation links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.nav-links a.router-link-active {
+  background: #1a5276;
+}
+
+/* Language toggle buttons */
+.lang-toggle button {
+  margin-left: 12px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #f5b700;
+  color: black;
+  transition: transform 0.15s, background 0.2s;
+}
+
+.lang-toggle button.selected {
+  background: white;
+  color: #0b3c5d;
+}
+
+.lang-toggle button:hover {
+  transform: scale(1.05);
+}

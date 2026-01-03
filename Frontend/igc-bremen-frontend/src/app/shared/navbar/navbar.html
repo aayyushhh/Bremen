@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <div class="navbar-left">
+    <a routerLink="/" class="logo">{{ langService.currentLang === 'en' ? 'IGC Bremen' : 'IGC Bremen' }}</a>
+  </div>
+
+  <ul class="nav-links">
+    <li><a routerLink="/" routerLinkActive="active">{{ langService.currentLang === 'en' ? 'Home' : 'Startseite' }}</a></li>
+    <li><a routerLink="/login" routerLinkActive="active">{{ langService.currentLang === 'en' ? 'Login' : 'Anmelden' }}</a></li>
+    <li><a routerLink="/signup" routerLinkActive="active">{{ langService.currentLang === 'en' ? 'Sign Up' : 'Registrieren' }}</a></li>
+  </ul>
+
+  <div class="lang-toggle">
+    <button (click)="switchLang('en')" [class.selected]="langService.currentLang === 'en'">EN</button>
+    <button (click)="switchLang('de')" [class.selected]="langService.currentLang === 'de'">DE</button>
+  </div>
+</nav>

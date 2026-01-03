@@ -1,0 +1,98 @@
+<div class="signup-container">
+
+  <div class="form-card">
+    <h2>Sign Up</h2>
+
+    <form (ngSubmit)="onSubmit()" #signupForm="ngForm">
+
+      <!-- Full Name -->
+      <div class="input-group">
+        <input
+          type="text"
+          name="fullName"
+          [(ngModel)]="model.fullName"
+          required
+          autocomplete="off"
+        />
+        <label>Full Name</label>
+      </div>
+
+      <!-- Age -->
+      <div class="input-group">
+        <input
+          type="number"
+          name="age"
+          [(ngModel)]="model.age"
+          required
+          autocomplete="off"
+        />
+        <label>Age</label>
+      </div>
+
+      <!-- College -->
+      <div class="input-group">
+        <input
+          type="text"
+          name="college"
+          [(ngModel)]="model.college"
+          required
+          autocomplete="off"
+        />
+        <label>College</label>
+      </div>
+
+      <!-- 🎓 Role Dropdown (Student / Alumni) -->
+     
+
+      <!-- Email -->
+      <div class="input-group">
+        <input
+          type="email"
+          name="email"
+          [(ngModel)]="model.email"
+          required
+          autocomplete="off"
+        />
+        <label>Email ID</label>
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <input
+          type="password"
+          name="password"
+          [(ngModel)]="model.password"
+          required
+        />
+        <label>Password</label>
+      </div>
+
+       <div class="input-group">
+        <select
+          name="role"
+          [(ngModel)]="model.role"
+          required
+          #role="ngModel"
+        >
+          <option [ngValue]="1">Student</option>
+          <option [ngValue]="0">Alumni</option>
+        </select>
+        <label>Select Role</label>
+        <p *ngIf="role.invalid && role.touched" class="validation-error">
+          Please select your role
+        </p>
+      </div>
+
+      <!-- Submit Button -->
+      <button
+        type="submit"
+        class="btn-submit"
+        [disabled]="!signupForm.valid"
+      >
+        Save
+      </button>
+
+    </form>
+  </div>
+
+</div>
