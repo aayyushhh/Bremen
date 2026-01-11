@@ -1,0 +1,21 @@
+.student-info {
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin: 30px auto;
+  max-width: 900px;
+}
+
+.student-info h2 {
+  font-size: 28px;
+  color: #0b3c5d;
+  margin-bottom: 14px;
+}
+
+.student-info p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 10px;
+}

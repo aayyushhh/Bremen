@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IGCBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc3d4543fea29ff84069a2a715db9df30e85367b")]
 [assembly: System.Reflection.AssemblyProductAttribute("IGCBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IGCBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

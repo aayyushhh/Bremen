@@ -13,4 +13,24 @@
     <button (click)="switchLang('en')" [class.selected]="langService.currentLang === 'en'">EN</button>
     <button (click)="switchLang('de')" [class.selected]="langService.currentLang === 'de'">DE</button>
   </div>
+
+  <nav class="navbar">
+  <a routerLink="/" class="logo">IGC Bremen Connect</a>
+
+  <ul class="nav-links">
+
+    <!-- Show Login/Signup only when NOT logged in -->
+    <li *ngIf="!isLoggedIn()"><a routerLink="/login">{{ langService.currentLang === 'en' ? 'Login' : 'Anmelden' }}</a></li>
+    <li *ngIf="!isLoggedIn()"><a routerLink="/signup">{{ langService.currentLang === 'en' ? 'Sign Up' : 'Registrieren' }}</a></li>
+
+    <!-- Show Logout only when logged in -->
+    <li *ngIf="isLoggedIn()">
+      <button (click)="logout()" class="logout-btn">
+        {{ langService.currentLang === 'en' ? 'Logout' : 'Abmelden' }}
+      </button>
+    </li>
+
+  </ul>
+</nav>
+
 </nav>
